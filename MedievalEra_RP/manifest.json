@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Medieval Era",
+    "description": "Resource pack for the Medieval Era add-on: names and textures for medieval mobs.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {"type": "resources", "uuid": "uuid-placeholder", "version": [1, 0, 0]}
+  ]
+}

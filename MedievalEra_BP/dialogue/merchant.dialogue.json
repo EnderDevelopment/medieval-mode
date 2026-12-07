@@ -1,0 +1,15 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:npc_dialogue": {
+    "scenes": [
+      {
+        "scene_tag": "merchant_trade",
+        "npc_name": "Merchant",
+        "text": "Welcome, traveller! The finest goods in the realm, if you have the coin.",
+        "buttons": [
+          {"name": "Show me your goods", "sequence": ["merchant_trade"]}
+        ]
+      }
+    ]
+  }
+}

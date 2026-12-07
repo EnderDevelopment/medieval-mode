@@ -1,0 +1,35 @@
+[
+  {
+    "rolls": 1,
+    "entries": [
+      {
+        "type": "item",
+        "name": "minecraft:iron_sword",
+        "quantity": 1,
+        "price": 6,
+        "price_min": 4
+      },
+      {
+        "type": "item",
+        "name": "minecraft:iron_chestplate",
+        "quantity": 1,
+        "price": 10,
+        "price_min": 8
+      },
+      {
+        "type": "item",
+        "name": "minecraft:shield",
+        "quantity": 1,
+        "price": 5,
+        "price_min": 3
+      },
+      {
+        "type": "item",
+        "name": "minecraft:bread",
+        "quantity": 4,
+        "price": 1,
+        "price_min": 1
+      }
+    ]
+  }
+]
